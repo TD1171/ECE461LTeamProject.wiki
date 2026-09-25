@@ -1,7 +1,7 @@
 # HaaS Team Project
 
 ## Overview
-This project is a proof-of-concept Hardware-as-a-Service web application.
+This project is a Hardware-as-a-Service web application.
 
 Users can:
 - Create and sign into accounts
