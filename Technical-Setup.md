@@ -41,7 +41,8 @@ npm start
 ```
 
 
-Open [http://localhost:3000/hardware](http://localhost:3000/hardware). React sends API requests to Flask at `http://localhost:5000`.
+- Frontend base: http://localhost:3000
+- Flask API: http://localhost:5000
 
 ## Data
 
