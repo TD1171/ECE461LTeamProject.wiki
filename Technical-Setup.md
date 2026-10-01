@@ -44,9 +44,28 @@ npm start
 - Frontend base: http://localhost:3000
 - Flask API: http://localhost:5000
 
-## Data
+## Configure MongoDB
 
+Create a file named `.env` in the repository root. Never commit this file.
 
+For MongoDB Atlas:
+
+1. Confirm you have access to the existing Atlas project and cluster.
+2. Add your current IP address under **Network Access** if it is not already listed.
+3. Use an existing MongoDB database user.
+4. Select **Connect > Drivers > Node.js** and copy the connection string.
+5. Put the connection string in `.env`, replacing the username and password placeholders:
+
+```env
+MONGODB_URI=mongodb+srv://<username>:<password>@<cluster-url>/myapp?retryWrites=true&w=majority
+```
+
+### Test the MongoDB connection
+
+From the repository root, run:
+
+```powershell
+node db.js
 
 ## Test
 
