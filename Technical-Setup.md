@@ -66,7 +66,7 @@ From the repository root, run:
 
 ```powershell
 node db.js
-
+```
 ## Test
 
 Run backend tests from the root:
